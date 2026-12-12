@@ -1,0 +1,16 @@
+{
+  "name": "baertweb",
+  "main": "worker.js",
+  "compatibility_date": "2025-11-01",
+  "workers_dev": false,
+  "routes": [
+    {
+      "pattern": "baertweb.be",
+      "custom_domain": true
+    },
+    {
+      "pattern": "www.baertweb.be",
+      "custom_domain": true
+    }
+  ]
+}
